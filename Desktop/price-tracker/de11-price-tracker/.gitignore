@@ -1,0 +1,9 @@
+.env
+raw/
+raw_day2/
+raw_day3/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
